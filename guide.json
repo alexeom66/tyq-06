@@ -1,0 +1,11 @@
+{
+  "mode": "manual",
+  "manual": {
+    "type": "images",
+    "pages": [
+      { "title": "겉면", "file": "./outer.png" },
+      { "title": "안쪽 면", "file": "./inner.png" }
+    ]
+  },
+  "videoEmbedUrl": ""
+}
